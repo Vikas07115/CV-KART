@@ -1,0 +1,19 @@
+@import './resumetemplate1.css';
+
+.resume-template-theme-5 .name-heading {
+  color: #b45309;
+}
+
+.resume-template-theme-5 .resume-container {
+  box-shadow: 0 4px 14px rgba(180, 83, 9, 0.15);
+}
+
+.resume-template-theme-5 .education-info .heading,
+.resume-template-theme-5 .skills .heading,
+.resume-template-theme-5 .experience .heading,
+.resume-template-theme-5 .projects .project-heading {
+  color: #b45309;
+  border-bottom: 2px solid #fde68a;
+  padding-bottom: 2px;
+  display: inline-block;
+}

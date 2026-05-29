@@ -1,0 +1,19 @@
+@import './resumetemplate1.css';
+
+.resume-template-theme-3 .name-heading {
+  color: #0f4c5c;
+}
+
+.resume-template-theme-3 .education-info .heading,
+.resume-template-theme-3 .skills .heading,
+.resume-template-theme-3 .links .heading,
+.resume-template-theme-3 .experience .heading,
+.resume-template-theme-3 .projects .project-heading,
+.resume-template-theme-3 .achievements .heading,
+.resume-template-theme-3 .extra-curricular .heading {
+  color: #0f4c5c;
+}
+
+.resume-template-theme-3 .resume-container {
+  border-top: 4px solid #0f4c5c;
+}
